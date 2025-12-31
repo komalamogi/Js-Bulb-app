@@ -1,0 +1,76 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.light-off .box{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, #5f5b5bbf,#1b1b1b);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1em;
+}
+
+.light-off .box i{
+    font-size: 3em;
+    color: rgba(10, 10, 10, 0.877);
+    filter:drop-shadow( 0 -10px 10px rgba(255, 255, 0 ,1));
+    transition:  transform 0.4s ease;
+    transform: rotate(0deg);
+
+}
+.light-off .box button{
+    width: 75px;
+    height: 40px;
+    background: transparent;
+    cursor: pointer;
+    outline: none;
+    font-weight: 535;
+    border-radius: 5px;
+    color: rgb(250, 247, 247);
+    border: 3px solid rgba(12, 12, 12, 0.781);
+    transition: all ease-in 0.2s;
+}
+.light-off .box button:hover{
+    transform: scale(1.05);
+}
+
+.light-on .box{
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to bottom, whitesmoke,#ffffff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 1em;
+
+
+}
+.light-on .box i{
+    font-size: 3em;
+    color: black;
+    transition: all ease-in 0.2s;
+    filter:drop-shadow( 0 -10px 10px rgba(255, 255, 0 ,1));
+    transition:  transform 0.4s ease;
+    
+}
+.light-on .box button{
+    width: 75px;
+    height: 40px;
+    background: transparent;
+    cursor: pointer;
+    outline: none;
+    font-weight: 535;
+    border-radius: 5px;
+    color: black;
+    border: 3px solid black;
+    transition: all ease-in 0.2s;
+}
+.light-on .box button:hover{
+    transform: scale(1.05);
+}
